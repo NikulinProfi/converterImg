@@ -2,6 +2,10 @@
 
 Веб-приложение на Express и Sharp: принимает изображение (например, JPEG или WebP), изменяет ширину до 800 px с сохранением пропорций и возвращает результат в формате PNG.
 
+## Why it matters
+
+converterImg is a small self-hosted web tool that turns an uploaded image (for example JPEG or WebP) into a PNG resized to 800 pixels wide, keeping the original proportions. It helps anyone who regularly needs images in one consistent format and size, for websites, online stores or documentation, without installing a graphics editor. It runs locally on Node.js, so images stay on your own machine and are not sent to a third-party service. You can use it from the browser or call it through a simple HTTP API, which makes it easy to plug into scripts and other tools. The project is maintained: in January 2027 version 1.1.0 added an MIT license, fixed a server startup crash and updated the documentation.
+
 ## Возможности
 
 - Загрузка изображения через веб-интерфейс или HTTP API
